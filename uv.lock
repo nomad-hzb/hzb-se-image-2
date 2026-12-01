@@ -4728,6 +4728,7 @@ plugins = [
     { name = "nomad-material-processing" },
     { name = "nomad-north-jupyter" },
     { name = "nomad-north-voila" },
+    { name = "pynxtools" },
 ]
 
 [package.metadata]
@@ -4746,6 +4747,7 @@ requires-dist = [
     { name = "nomad-material-processing", marker = "extra == 'plugins'", git = "https://github.com/FAIRmat-NFDI/nomad-material-processing.git" },
     { name = "nomad-north-jupyter", marker = "extra == 'plugins'", specifier = ">=0.2.6" },
     { name = "nomad-north-voila", marker = "extra == 'plugins'", specifier = ">=0.1.15" },
+    { name = "pynxtools", marker = "extra == 'plugins'", specifier = ">=0.17.0" },
     { name = "pyvis", marker = "extra == 'jupyter'" },
     { name = "voila", marker = "extra == 'jupyter'" },
 ]
