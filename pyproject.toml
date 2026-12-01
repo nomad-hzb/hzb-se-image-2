@@ -39,25 +39,12 @@ plugins = [
   'nomad-north-jupyter>=0.2.6',
   'nomad-gui==2.0.1',]
 jupyter = [
-    'voila',
-    'ipywidgets',
-    'ipyaggrid',
-    'ipyvuetify',
-    'ipysheet',
-    'ipydatagrid',
-    'jupyter-flex',
-    'ipympl',
-    'electrokitty',
-    #'baybe',
-    #'ipython<9',
-    #'ipykernel<7',
-    'pyvis',
-    'lmfit',
-    'jupyterlab_h5web',
-    'jupyterlab>4.0',
-    'seaborn',
-    'jupyter-events',
-    'jupyterlab-spreadsheet-editor' # 'jupyterhub<5','oauthenticator<16'
+  "jupyter-events",
+  "voila",
+  "ipywidgets",
+  "ipyaggrid",
+  "ipyvuetify",
+  "pyvis",
 ]
 gpu-action = []
 cpu-action = []
