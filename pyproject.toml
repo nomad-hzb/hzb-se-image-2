@@ -43,6 +43,7 @@ plugins = [
 jupyter = [
   "jupyter-events",
   "voila",
+  "ipympl",
   "ipywidgets",
   "ipyaggrid",
   "ipyvuetify",
